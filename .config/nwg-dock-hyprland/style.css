@@ -1,0 +1,30 @@
+window {
+    background: rgba(24, 24, 37, 0.90);
+    border-radius: 10px;
+    border: 1px solid rgba(51, 204, 255, 0.30);
+}
+
+#box {
+    padding: 2px 6px;
+}
+
+#active {
+    border-bottom: solid 2px #00ff99;
+}
+
+button, image {
+    background: none;
+    border-style: none;
+    box-shadow: none;
+}
+
+button {
+    padding: 1px;
+    margin: 0 2px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: rgba(51, 204, 255, 0.18);
+}
